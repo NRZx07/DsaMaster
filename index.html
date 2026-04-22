@@ -1,0 +1,2021 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Striver A2Z Sheet: LeetCode Problems</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      @media print {
+        .no-print {
+          display: none;
+        }
+        body {
+          -webkit-print-color-adjust: exact; /* Chrome, Safari */
+          color-adjust: exact; /* Firefox */
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 text-gray-800">
+    <div class="container mx-auto p-4 sm:p-8">
+      <header class="text-center mb-8">
+        <h1
+          class="text-3xl font-extrabold bg-gradient-to-r from-green-500 to-emerald-700 bg-clip-text text-transparent tracking-wide drop-shadow-md hover:scale-105 transition duration-300 absolute top-0 left-0"
+        >
+          Dsa Master
+        </h1>
+        <h1 class="text-4xl font-bold text-gray-900">
+          Striver's A2Z DSA Sheet
+        </h1>
+        <p class="text-lg text-gray-600 mt-2">Curated LeetCode Problems</p>
+        <button
+          onclick="window.print()"
+          class="no-print mt-6 bg-blue-600 text-white font-bold py-2 px-6 rounded-lg shadow-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-transform transform hover:scale-105"
+        >
+          Print to PDF
+        </button>
+      </header>
+
+      <div id="problem-list" class="space-y-8">
+        <!-- Problems will be injected here by JavaScript -->
+      </div>
+    </div>
+
+    <script>
+      const problemData = [
+        {
+          step: "Step 1: Learn The Basics",
+          sections: [
+            {
+              title: "1.4: Learn Basic Recursion",
+              problems: [
+                {
+                  name: "N-th Fibonacci Number",
+                  url: "https://leetcode.com/problems/n-th-tribonacci-number/",
+                },
+              ],
+            },
+            {
+              title: "1.5: Learn Basic Hashing",
+              problems: [
+                {
+                  name: "Two Sum",
+                  url: "https://leetcode.com/problems/two-sum/",
+                },
+                {
+                  name: "Find the Highest/Lowest Frequency Elements",
+                  url: "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 2: Learn Important Sorting Techniques",
+          sections: [
+            {
+              title: "2.1: Sorting-I",
+              problems: [
+                {
+                  name: "Sort Colors",
+                  url: "https://leetcode.com/problems/sort-colors/",
+                },
+              ],
+            },
+            {
+              title: "2.2: Sorting-II",
+              problems: [
+                {
+                  name: "Merge Sorted Array",
+                  url: "https://leetcode.com/problems/merge-sorted-array/",
+                },
+                {
+                  name: "Missing Number",
+                  url: "https://leetcode.com/problems/missing-number/",
+                },
+                {
+                  name: "Maximum Product Subarray",
+                  url: "https://leetcode.com/problems/maximum-product-subarray/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
+          sections: [
+            {
+              title: "3.1: Easy",
+              problems: [
+                {
+                  name: "Largest Element in an Array",
+                  url: "https://leetcode.com/problems/find-the-largest-value-in-each-tree-row/",
+                },
+                {
+                  name: "Second Largest Element in an Array",
+                  url: "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+                },
+                {
+                  name: "Remove Duplicates from Sorted Array",
+                  url: "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+                },
+                {
+                  name: "Rotate Array",
+                  url: "https://leetcode.com/problems/rotate-array/",
+                },
+                {
+                  name: "Move Zeroes",
+                  url: "https://leetcode.com/problems/move-zeroes/",
+                },
+                {
+                  name: "Find the Union",
+                  url: "https://leetcode.com/problems/intersection-of-two-arrays/",
+                },
+                {
+                  name: "Missing Number",
+                  url: "https://leetcode.com/problems/missing-number/",
+                },
+                {
+                  name: "Maximum Consecutive Ones",
+                  url: "https://leetcode.com/problems/max-consecutive-ones/",
+                },
+                {
+                  name: "Find the number that appears once, and the other numbers twice",
+                  url: "https://leetcode.com/problems/single-number/",
+                },
+              ],
+            },
+            {
+              title: "3.2: Medium",
+              problems: [
+                {
+                  name: "Two Sum",
+                  url: "https://leetcode.com/problems/two-sum/",
+                },
+                {
+                  name: "Sort Colors",
+                  url: "https://leetcode.com/problems/sort-colors/",
+                },
+                {
+                  name: "Majority Element (>N/2 times)",
+                  url: "https://leetcode.com/problems/majority-element/",
+                },
+                {
+                  name: "Maximum Subarray",
+                  url: "https://leetcode.com/problems/maximum-subarray/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+                },
+                {
+                  name: "Rearrange Array Elements by Sign",
+                  url: "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+                },
+                {
+                  name: "Next Permutation",
+                  url: "https://leetcode.com/problems/next-permutation/",
+                },
+                {
+                  name: "Leaders in an Array",
+                  url: "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
+                },
+                {
+                  name: "Longest Consecutive Sequence",
+                  url: "https://leetcode.com/problems/longest-consecutive-sequence/",
+                },
+                {
+                  name: "Set Matrix Zeroes",
+                  url: "https://leetcode.com/problems/set-matrix-zeroes/",
+                },
+                {
+                  name: "Rotate Image",
+                  url: "https://leetcode.com/problems/rotate-image/",
+                },
+                {
+                  name: "Spiral Matrix",
+                  url: "https://leetcode.com/problems/spiral-matrix/",
+                },
+              ],
+            },
+            {
+              title: "3.3: Hard",
+              problems: [
+                {
+                  name: "Pascal's Triangle",
+                  url: "https://leetcode.com/problems/pascals-triangle/",
+                },
+                {
+                  name: "Majority Element (>N/3 times)",
+                  url: "https://leetcode.com/problems/majority-element-ii/",
+                },
+                { name: "3Sum", url: "https://leetcode.com/problems/3sum/" },
+                { name: "4Sum", url: "https://leetcode.com/problems/4sum/" },
+                {
+                  name: "Largest Subarray with 0 Sum",
+                  url: "https://leetcode.com/problems/contiguous-array/",
+                },
+                {
+                  name: "Count number of subarrays with given xor K",
+                  url: "https://leetcode.com/problems/subarray-sum-equals-k/",
+                },
+                {
+                  name: "Merge Overlapping Subintervals",
+                  url: "https://leetcode.com/problems/merge-intervals/",
+                },
+                {
+                  name: "Merge Sorted Arrays",
+                  url: "https://leetcode.com/problems/merge-sorted-array/",
+                },
+                {
+                  name: "Find the repeating and missing numbers",
+                  url: "https://leetcode.com/problems/find-the-duplicate-number/",
+                },
+                {
+                  name: "Count Inversions",
+                  url: "https://leetcode.com/problems/global-and-local-inversions/",
+                },
+                {
+                  name: "Reverse Pairs",
+                  url: "https://leetcode.com/problems/reverse-pairs/",
+                },
+                {
+                  name: "Maximum Product Subarray",
+                  url: "https://leetcode.com/problems/maximum-product-subarray/",
+                },
+              ],
+            },
+          ],
+        },
+        // Add all other steps similarly...
+        {
+          step: "Step 17: Tries",
+          sections: [
+            {
+              title: "17.1: Theory and Problems",
+              problems: [
+                {
+                  name: "Implement Trie",
+                  url: "https://leetcode.com/problems/implement-trie-prefix-tree/",
+                },
+                {
+                  name: "Implement Trie II",
+                  url: "https://leetcode.com/problems/implement-trie-ii-prefix-tree/",
+                },
+                {
+                  name: "Longest String with All Prefixes",
+                  url: "https://leetcode.com/problems/longest-word-in-dictionary/",
+                },
+                {
+                  name: "Number of Distinct Substrings in a String",
+                  url: "https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/",
+                },
+                {
+                  name: "Power Set",
+                  url: "https://leetcode.com/problems/subsets/",
+                },
+                {
+                  name: "Maximum XOR of two numbers in an array",
+                  url: "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+                },
+                {
+                  name: "Maximum XOR With an Element From Array",
+                  url: "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+                },
+              ],
+            },
+          ],
+        },
+      ];
+
+      // This is a condensed version of the data for brevity in the example.
+      // The full data structure would include all 17 steps.
+      const fullProblemData = [
+        {
+          step: "Step 1: Learn The Basics",
+          sections: [
+            {
+              title: "1.4: Learn Basic Recursion",
+              problems: [
+                {
+                  name: "N-th Fibonacci Number",
+                  url: "https://leetcode.com/problems/n-th-tribonacci-number/",
+                },
+              ],
+            },
+            {
+              title: "1.5: Learn Basic Hashing",
+              problems: [
+                {
+                  name: "Two Sum",
+                  url: "https://leetcode.com/problems/two-sum/",
+                },
+                {
+                  name: "Find the Highest/Lowest Frequency Elements",
+                  url: "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 2: Learn Important Sorting Techniques",
+          sections: [
+            {
+              title: "2.1: Sorting-I",
+              problems: [
+                {
+                  name: "Sort Colors",
+                  url: "https://leetcode.com/problems/sort-colors/",
+                },
+              ],
+            },
+            {
+              title: "2.2: Sorting-II",
+              problems: [
+                {
+                  name: "Merge Sorted Array",
+                  url: "https://leetcode.com/problems/merge-sorted-array/",
+                },
+                {
+                  name: "Missing Number",
+                  url: "https://leetcode.com/problems/missing-number/",
+                },
+                {
+                  name: "Maximum Product Subarray",
+                  url: "https://leetcode.com/problems/maximum-product-subarray/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
+          sections: [
+            {
+              title: "3.1: Easy",
+              problems: [
+                {
+                  name: "Largest Element in an Array",
+                  url: "https://leetcode.com/problems/find-the-largest-value-in-each-tree-row/",
+                },
+                {
+                  name: "Second Largest Element in an Array",
+                  url: "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+                },
+                {
+                  name: "Remove Duplicates from Sorted Array",
+                  url: "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+                },
+                {
+                  name: "Rotate Array",
+                  url: "https://leetcode.com/problems/rotate-array/",
+                },
+                {
+                  name: "Move Zeroes",
+                  url: "https://leetcode.com/problems/move-zeroes/",
+                },
+                {
+                  name: "Find the Union",
+                  url: "https://leetcode.com/problems/intersection-of-two-arrays/",
+                },
+                {
+                  name: "Missing Number",
+                  url: "https://leetcode.com/problems/missing-number/",
+                },
+                {
+                  name: "Maximum Consecutive Ones",
+                  url: "https://leetcode.com/problems/max-consecutive-ones/",
+                },
+                {
+                  name: "Find the number that appears once, and the other numbers twice",
+                  url: "https://leetcode.com/problems/single-number/",
+                },
+              ],
+            },
+            {
+              title: "3.2: Medium",
+              problems: [
+                {
+                  name: "Two Sum",
+                  url: "https://leetcode.com/problems/two-sum/",
+                },
+                {
+                  name: "Sort Colors",
+                  url: "https://leetcode.com/problems/sort-colors/",
+                },
+                {
+                  name: "Majority Element (>N/2 times)",
+                  url: "https://leetcode.com/problems/majority-element/",
+                },
+                {
+                  name: "Maximum Subarray",
+                  url: "https://leetcode.com/problems/maximum-subarray/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+                },
+                {
+                  name: "Rearrange Array Elements by Sign",
+                  url: "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+                },
+                {
+                  name: "Next Permutation",
+                  url: "https://leetcode.com/problems/next-permutation/",
+                },
+                {
+                  name: "Leaders in an Array",
+                  url: "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
+                },
+                {
+                  name: "Longest Consecutive Sequence",
+                  url: "https://leetcode.com/problems/longest-consecutive-sequence/",
+                },
+                {
+                  name: "Set Matrix Zeroes",
+                  url: "https://leetcode.com/problems/set-matrix-zeroes/",
+                },
+                {
+                  name: "Rotate Image",
+                  url: "https://leetcode.com/problems/rotate-image/",
+                },
+                {
+                  name: "Spiral Matrix",
+                  url: "https://leetcode.com/problems/spiral-matrix/",
+                },
+              ],
+            },
+            {
+              title: "3.3: Hard",
+              problems: [
+                {
+                  name: "Pascal's Triangle",
+                  url: "https://leetcode.com/problems/pascals-triangle/",
+                },
+                {
+                  name: "Majority Element (>N/3 times)",
+                  url: "https://leetcode.com/problems/majority-element-ii/",
+                },
+                { name: "3Sum", url: "https://leetcode.com/problems/3sum/" },
+                { name: "4Sum", url: "https://leetcode.com/problems/4sum/" },
+                {
+                  name: "Largest Subarray with 0 Sum",
+                  url: "https://leetcode.com/problems/contiguous-array/",
+                },
+                {
+                  name: "Count number of subarrays with given xor K",
+                  url: "https://leetcode.com/problems/subarray-sum-equals-k/",
+                },
+                {
+                  name: "Merge Overlapping Subintervals",
+                  url: "https://leetcode.com/problems/merge-intervals/",
+                },
+                {
+                  name: "Merge Sorted Arrays",
+                  url: "https://leetcode.com/problems/merge-sorted-array/",
+                },
+                {
+                  name: "Find the repeating and missing numbers",
+                  url: "https://leetcode.com/problems/find-the-duplicate-number/",
+                },
+                {
+                  name: "Count Inversions",
+                  url: "https://leetcode.com/problems/global-and-local-inversions/",
+                },
+                {
+                  name: "Reverse Pairs",
+                  url: "https://leetcode.com/problems/reverse-pairs/",
+                },
+                {
+                  name: "Maximum Product Subarray",
+                  url: "https://leetcode.com/problems/maximum-product-subarray/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
+          sections: [
+            {
+              title: "4.1: 1D Arrays",
+              problems: [
+                {
+                  name: "Binary Search",
+                  url: "https://leetcode.com/problems/binary-search/",
+                },
+                {
+                  name: "Implement Lower Bound",
+                  url: "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+                },
+                {
+                  name: "Implement Upper Bound",
+                  url: "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+                },
+                {
+                  name: "Search Insert Position",
+                  url: "https://leetcode.com/problems/search-insert-position/",
+                },
+                {
+                  name: "Find First and Last Position of Element in Sorted Array",
+                  url: "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+                },
+                {
+                  name: "Count Occurrences in Sorted Array",
+                  url: "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+                },
+                {
+                  name: "Search in Rotated Sorted Array I",
+                  url: "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+                },
+                {
+                  name: "Search in Rotated Sorted Array II",
+                  url: "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+                },
+                {
+                  name: "Find Minimum in Rotated Sorted Array",
+                  url: "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+                },
+                {
+                  name: "Single Element in a Sorted Array",
+                  url: "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+                },
+                {
+                  name: "Find Peak Element",
+                  url: "https://leetcode.com/problems/find-peak-element/",
+                },
+              ],
+            },
+            {
+              title: "4.2: 2D Arrays",
+              problems: [
+                {
+                  name: "Search a 2D Matrix",
+                  url: "https://leetcode.com/problems/search-a-2d-matrix/",
+                },
+                {
+                  name: "Search a 2D Matrix II",
+                  url: "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+                },
+                {
+                  name: "Find Peak Element II",
+                  url: "https://leetcode.com/problems/find-a-peak-element-ii/",
+                },
+                {
+                  name: "Median in a Row-Wise Sorted Matrix",
+                  url: "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+                },
+              ],
+            },
+            {
+              title: "4.3: Search Space",
+              problems: [
+                {
+                  name: "Find square root of a number",
+                  url: "https://leetcode.com/problems/sqrtx/",
+                },
+                {
+                  name: "Find the N-th root of an integer",
+                  url: "https://leetcode.com/problems/powx-n/",
+                },
+                {
+                  name: "Koko Eating Bananas",
+                  url: "https://leetcode.com/problems/koko-eating-bananas/",
+                },
+                {
+                  name: "Minimum Number of Days to Make m Bouquets",
+                  url: "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+                },
+                {
+                  name: "Find the Smallest Divisor Given a Threshold",
+                  url: "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+                },
+                {
+                  name: "Capacity To Ship Packages Within D Days",
+                  url: "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+                },
+                {
+                  name: "Kth Missing Positive Number",
+                  url: "https://leetcode.com/problems/kth-missing-positive-number/",
+                },
+                {
+                  name: "Aggressive Cows",
+                  url: "https://leetcode.com/problems/magnetic-force-between-two-balls/",
+                },
+                {
+                  name: "Split Array Largest Sum",
+                  url: "https://leetcode.com/problems/split-array-largest-sum/",
+                },
+                {
+                  name: "Kth Smallest Element in a Sorted Matrix",
+                  url: "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+                },
+                {
+                  name: "Median of Two Sorted Arrays",
+                  url: "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+                },
+                {
+                  name: "K-th Element of Two Sorted Arrays",
+                  url: "https://leetcode.com/problems/k-th-smallest-prime-fraction/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 5: Strings [Easy -> Medium -> Hard]",
+          sections: [
+            {
+              title: "5.1: Easy",
+              problems: [
+                {
+                  name: "Remove Outermost Parentheses",
+                  url: "https://leetcode.com/problems/remove-outermost-parentheses/",
+                },
+                {
+                  name: "Reverse Words in a String",
+                  url: "https://leetcode.com/problems/reverse-words-in-a-string/",
+                },
+                {
+                  name: "Largest Odd Number in String",
+                  url: "https://leetcode.com/problems/largest-odd-number-in-string/",
+                },
+                {
+                  name: "Longest Common Prefix",
+                  url: "https://leetcode.com/problems/longest-common-prefix/",
+                },
+                {
+                  name: "Isomorphic Strings",
+                  url: "https://leetcode.com/problems/isomorphic-strings/",
+                },
+                {
+                  name: "Check if one string is a rotation of another",
+                  url: "https://leetcode.com/problems/rotate-string/",
+                },
+                {
+                  name: "Valid Anagram",
+                  url: "https://leetcode.com/problems/valid-anagram/",
+                },
+              ],
+            },
+            {
+              title: "5.2: Medium",
+              problems: [
+                {
+                  name: "Sort Characters By Frequency",
+                  url: "https://leetcode.com/problems/sort-characters-by-frequency/",
+                },
+                {
+                  name: "Maximum Nesting Depth of the Parentheses",
+                  url: "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+                },
+                {
+                  name: "Roman to Integer",
+                  url: "https://leetcode.com/problems/roman-to-integer/",
+                },
+                {
+                  name: "String to Integer (atoi)",
+                  url: "https://leetcode.com/problems/string-to-integer-atoi/",
+                },
+                {
+                  name: "Count with K different characters",
+                  url: "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+                },
+                {
+                  name: "Longest Palindromic Substring",
+                  url: "https://leetcode.com/problems/longest-palindromic-substring/",
+                },
+                {
+                  name: "Sum of Beauty of All Substrings",
+                  url: "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+                },
+                {
+                  name: "Reverse Words in a String",
+                  url: "https://leetcode.com/problems/reverse-words-in-a-string/",
+                },
+              ],
+            },
+            {
+              title: "5.3: Hard",
+              problems: [
+                {
+                  name: "Shortest Palindrome",
+                  url: "https://leetcode.com/problems/shortest-palindrome/",
+                },
+                {
+                  name: "Longest Substring Without Repeating Characters",
+                  url: "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+                },
+                {
+                  name: "Minimum Window Substring",
+                  url: "https://leetcode.com/problems/minimum-window-substring/",
+                },
+                {
+                  name: "Valid Number",
+                  url: "https://leetcode.com/problems/valid-number/",
+                },
+                {
+                  name: "Count and Say",
+                  url: "https://leetcode.com/problems/count-and-say/",
+                },
+                {
+                  name: "Compare Version Numbers",
+                  url: "https://leetcode.com/problems/compare-version-numbers/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 6: Learn Linked List [Single LL, Double LL, Medium, Hard]",
+          sections: [
+            {
+              title: "6.1: 1D Linked List",
+              problems: [
+                {
+                  name: "Introduction to Linked List",
+                  url: "https://leetcode.com/problems/design-linked-list/",
+                },
+              ],
+            },
+            {
+              title: "6.2: 2D Linked List",
+              problems: [
+                {
+                  name: "Introduction to Doubly Linked List",
+                  url: "https://leetcode.com/problems/design-browser-history/",
+                },
+              ],
+            },
+            {
+              title: "6.3: Medium LL",
+              problems: [
+                {
+                  name: "Middle of the Linked List",
+                  url: "https://leetcode.com/problems/middle-of-the-linked-list/",
+                },
+                {
+                  name: "Reverse Linked List",
+                  url: "https://leetcode.com/problems/reverse-linked-list/",
+                },
+                {
+                  name: "Detect a Cycle in a Linked List",
+                  url: "https://leetcode.com/problems/linked-list-cycle/",
+                },
+                {
+                  name: "Find the starting point of the Loop of Linked List",
+                  url: "https://leetcode.com/problems/linked-list-cycle-ii/",
+                },
+                {
+                  name: "Length of the Loop in a Linked List",
+                  url: "https://leetcode.com/problems/linked-list-cycle-ii/",
+                },
+                {
+                  name: "Palindrome Linked List",
+                  url: "https://leetcode.com/problems/palindrome-linked-list/",
+                },
+                {
+                  name: "Segregate odd and even nodes in a Linked List",
+                  url: "https://leetcode.com/problems/odd-even-linked-list/",
+                },
+                {
+                  name: "Remove Nth Node From End of List",
+                  url: "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+                },
+                {
+                  name: "Sort a LL of 0's, 1's and 2's",
+                  url: "https://leetcode.com/problems/sort-list/",
+                },
+                {
+                  name: "Add Two Numbers",
+                  url: "https://leetcode.com/problems/add-two-numbers/",
+                },
+                {
+                  name: "Add 1 to a number represented as Linked List",
+                  url: "https://leetcode.com/problems/plus-one-linked-list/",
+                },
+              ],
+            },
+            {
+              title: "6.4: Hard LL",
+              problems: [
+                {
+                  name: "Reverse Nodes in k-Group",
+                  url: "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+                },
+                {
+                  name: "Rotate List",
+                  url: "https://leetcode.com/problems/rotate-list/",
+                },
+                {
+                  name: "Copy List with Random Pointer",
+                  url: "https://leetcode.com/problems/copy-list-with-random-pointer/",
+                },
+                {
+                  name: "Flattening a Linked List",
+                  url: "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 7: Recursion [Easy -> Hard]",
+          sections: [
+            {
+              title: "7.1: Get a Strong Hold",
+              problems: [
+                {
+                  name: "Sort a stack",
+                  url: "https://leetcode.com/problems/sort-an-array/",
+                },
+                {
+                  name: "Reverse a Stack",
+                  url: "https://leetcode.com/problems/reverse-string/",
+                },
+              ],
+            },
+            {
+              title: "7.2: Subsequences Pattern",
+              problems: [
+                {
+                  name: "Generate all binary strings",
+                  url: "https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/",
+                },
+                {
+                  name: "Generate Parentheses",
+                  url: "https://leetcode.com/problems/generate-parentheses/",
+                },
+                {
+                  name: "Subset Sum",
+                  url: "https://leetcode.com/problems/partition-equal-subset-sum/",
+                },
+                {
+                  name: "Subsets II",
+                  url: "https://leetcode.com/problems/subsets-ii/",
+                },
+                {
+                  name: "Combination Sum",
+                  url: "https://leetcode.com/problems/combination-sum/",
+                },
+                {
+                  name: "Combination Sum II",
+                  url: "https://leetcode.com/problems/combination-sum-ii/",
+                },
+                {
+                  name: "Palindrome Partitioning",
+                  url: "https://leetcode.com/problems/palindrome-partitioning/",
+                },
+              ],
+            },
+            {
+              title: "7.3: Trying all Stuffs | Hard",
+              problems: [
+                {
+                  name: "Letter Combinations of a Phone Number",
+                  url: "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+                },
+                {
+                  name: "Word Search",
+                  url: "https://leetcode.com/problems/word-search/",
+                },
+                {
+                  name: "N-Queens",
+                  url: "https://leetcode.com/problems/n-queens/",
+                },
+                {
+                  name: "Rat in a Maze",
+                  url: "https://leetcode.com/problems/path-with-maximum-gold/",
+                },
+                {
+                  name: "M-Coloring Problem",
+                  url: "https://leetcode.com/problems/path-with-maximum-gold/",
+                },
+                {
+                  name: "Sudoku Solver",
+                  url: "https://leetcode.com/problems/sudoku-solver/",
+                },
+                {
+                  name: "Expression Add Operators",
+                  url: "https://leetcode.com/problems/expression-add-operators/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 8: Bit Manipulation",
+          sections: [
+            {
+              title: "8.1: Learn Bit Manipulation",
+              problems: [
+                {
+                  name: "Introduction to Bit Manipulation",
+                  url: "https://leetcode.com/problems/number-of-1-bits/",
+                },
+                {
+                  name: "Check if the i-th bit is set or not",
+                  url: "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+                },
+                {
+                  name: "Check if a number is odd or even",
+                  url: "https://leetcode.com/problems/odd-string-difference/",
+                },
+                {
+                  name: "Check if a number is a power of 2 or not",
+                  url: "https://leetcode.com/problems/power-of-two/",
+                },
+                {
+                  name: "Count the number of set bits",
+                  url: "https://leetcode.com/problems/number-of-1-bits/",
+                },
+                {
+                  name: "Set/Unset the i-th bit",
+                  url: "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+                },
+                {
+                  name: "Toggle the i-th bit",
+                  url: "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+                },
+                {
+                  name: "Clear the last i bits",
+                  url: "https://leetcode.com/problems/clear-digits/",
+                },
+                {
+                  name: "Remove the last set bit",
+                  url: "https://leetcode.com/problems/number-of-1-bits/",
+                },
+              ],
+            },
+            {
+              title: "8.2: Interview Problems",
+              problems: [
+                {
+                  name: "Find xor of numbers from L to R",
+                  url: "https://leetcode.com/problems/find-xor-sum-of-all-pairs-bitwise-and/",
+                },
+                {
+                  name: "Single Number",
+                  url: "https://leetcode.com/problems/single-number/",
+                },
+                {
+                  name: "Single Number II",
+                  url: "https://leetcode.com/problems/single-number-ii/",
+                },
+                {
+                  name: "Single Number III",
+                  url: "https://leetcode.com/problems/single-number-iii/",
+                },
+                {
+                  name: "Power Set",
+                  url: "https://leetcode.com/problems/subsets/",
+                },
+                {
+                  name: "Find xor of sum of all pairs",
+                  url: "https://leetcode.com/problems/find-xor-sum-of-all-pairs-bitwise-and/",
+                },
+                {
+                  name: "Minimum Bit Flips to Convert Number",
+                  url: "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 9: Stacks and Queues",
+          sections: [
+            {
+              title: "9.1: Learning",
+              problems: [
+                {
+                  name: "Implement Stack using Arrays",
+                  url: "https://leetcode.com/problems/implement-stack-using-queues/",
+                },
+                {
+                  name: "Implement Queue using Arrays",
+                  url: "https://leetcode.com/problems/implement-queue-using-stacks/",
+                },
+                {
+                  name: "Implement Stack using Queues",
+                  url: "https://leetcode.com/problems/implement-stack-using-queues/",
+                },
+                {
+                  name: "Implement Queue using Stacks",
+                  url: "https://leetcode.com/problems/implement-queue-using-stacks/",
+                },
+              ],
+            },
+            {
+              title: "9.2: Medium Problems",
+              problems: [
+                {
+                  name: "Valid Parentheses",
+                  url: "https://leetcode.com/problems/valid-parentheses/",
+                },
+                {
+                  name: "Next Greater Element",
+                  url: "https://leetcode.com/problems/next-greater-element-i/",
+                },
+                {
+                  name: "Next Greater Element II",
+                  url: "https://leetcode.com/problems/next-greater-element-ii/",
+                },
+                {
+                  name: "Trapping Rain Water",
+                  url: "https://leetcode.com/problems/trapping-rain-water/",
+                },
+                {
+                  name: "Largest Rectangle in Histogram",
+                  url: "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+                },
+                {
+                  name: "Asteroid Collision",
+                  url: "https://leetcode.com/problems/asteroid-collision/",
+                },
+                {
+                  name: "Sum of Subarray Minimums",
+                  url: "https://leetcode.com/problems/sum-of-subarray-minimums/",
+                },
+              ],
+            },
+            {
+              title: "9.3: Hard Problems",
+              problems: [
+                {
+                  name: "Sliding Window Maximum",
+                  url: "https://leetcode.com/problems/sliding-window-maximum/",
+                },
+                {
+                  name: "The Celebrity Problem",
+                  url: "https://leetcode.com/problems/find-the-celebrity/",
+                },
+                {
+                  name: "LRU Cache",
+                  url: "https://leetcode.com/problems/lru-cache/",
+                },
+                {
+                  name: "LFU Cache",
+                  url: "https://leetcode.com/problems/lfu-cache/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 10: Sliding Window & Two Pointer",
+          sections: [
+            {
+              title: "10.1: Medium Problems",
+              problems: [
+                {
+                  name: "Longest Substring Without Repeating Characters",
+                  url: "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+                },
+                {
+                  name: "Max Consecutive Ones III",
+                  url: "https://leetcode.com/problems/max-consecutive-ones-iii/",
+                },
+                {
+                  name: "Fruit Into Baskets",
+                  url: "https://leetcode.com/problems/fruit-into-baskets/",
+                },
+                {
+                  name: "Longest Repeating Character Replacement",
+                  url: "https://leetcode.com/problems/longest-repeating-character-replacement/",
+                },
+                {
+                  name: "Binary Subarrays With Sum",
+                  url: "https://leetcode.com/problems/binary-subarrays-with-sum/",
+                },
+                {
+                  name: "Count Number of Nice Subarrays",
+                  url: "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+                },
+                {
+                  name: "Number of Substrings Containing All Three Characters",
+                  url: "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+                },
+                {
+                  name: "Maximum Points You Can Obtain from Cards",
+                  url: "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+                },
+              ],
+            },
+            {
+              title: "10.2: Hard Problems",
+              problems: [
+                {
+                  name: "Longest Substring with At Most K Distinct Characters",
+                  url: "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/",
+                },
+                {
+                  name: "Subarrays with K Different Integers",
+                  url: "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+                },
+                {
+                  name: "Minimum Window Substring",
+                  url: "https://leetcode.com/problems/minimum-window-substring/",
+                },
+                {
+                  name: "Minimum Window Subsequence",
+                  url: "https://leetcode.com/problems/minimum-window-subsequence/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 11: Heaps",
+          sections: [
+            {
+              title: "11.1: Learning",
+              problems: [
+                {
+                  name: "Introduction to Heaps",
+                  url: "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+                },
+              ],
+            },
+            {
+              title: "11.2: Medium Problems",
+              problems: [
+                {
+                  name: "Kth Largest Element in an Array",
+                  url: "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+                },
+                {
+                  name: "Sort an array using Heap",
+                  url: "https://leetcode.com/problems/sort-an-array/",
+                },
+                {
+                  name: "Kth smallest element",
+                  url: "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+                },
+                {
+                  name: "Merge K Sorted Arrays",
+                  url: "https://leetcode.com/problems/merge-k-sorted-lists/",
+                },
+                {
+                  name: "Replace elements by its rank in the array",
+                  url: "https://leetcode.com/problems/rank-transform-of-an-array/",
+                },
+                {
+                  name: "Task Scheduler",
+                  url: "https://leetcode.com/problems/task-scheduler/",
+                },
+                {
+                  name: "Hands of Straights",
+                  url: "https://leetcode.com/problems/hand-of-straights/",
+                },
+              ],
+            },
+            {
+              title: "11.3: Hard Problems",
+              problems: [
+                {
+                  name: "Top K Frequent Elements",
+                  url: "https://leetcode.com/problems/top-k-frequent-elements/",
+                },
+                {
+                  name: "Find Median from Data Stream",
+                  url: "https://leetcode.com/problems/find-median-from-data-stream/",
+                },
+                {
+                  name: "Kth largest element in a stream",
+                  url: "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+                },
+                {
+                  name: "Design Twitter",
+                  url: "https://leetcode.com/problems/design-twitter/",
+                },
+                {
+                  name: "Connect `n` ropes with minimum cost",
+                  url: "https://leetcode.com/problems/minimum-cost-to-connect-sticks/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 12: Greedy Algorithms",
+          sections: [
+            {
+              title: "12.1: Easy Problems",
+              problems: [
+                {
+                  name: "Assign Cookies",
+                  url: "https://leetcode.com/problems/assign-cookies/",
+                },
+                {
+                  name: "Lemonade Change",
+                  url: "https://leetcode.com/problems/lemonade-change/",
+                },
+                {
+                  name: "Valid Parenthesis Checker",
+                  url: "https://leetcode.com/problems/valid-parenthesis-string/",
+                },
+              ],
+            },
+            {
+              title: "12.2: Medium/Hard Problems",
+              problems: [
+                {
+                  name: "N meetings in one room",
+                  url: "https://leetcode.com/problems/meeting-rooms-ii/",
+                },
+                {
+                  name: "Jump Game",
+                  url: "https://leetcode.com/problems/jump-game/",
+                },
+                {
+                  name: "Jump Game II",
+                  url: "https://leetcode.com/problems/jump-game-ii/",
+                },
+                {
+                  name: "Minimum number of platforms required for a railway",
+                  url: "https://leetcode.com/problems/meeting-rooms-ii/",
+                },
+                {
+                  name: "Job Sequencing Problem",
+                  url: "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
+                },
+                { name: "Candy", url: "https://leetcode.com/problems/candy/" },
+                {
+                  name: "Project Management",
+                  url: "https://leetcode.com/problems/ipo/",
+                },
+                {
+                  name: "Shortest Job First",
+                  url: "https://leetcode.com/problems/single-threaded-cpu/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 13: Binary Trees",
+          sections: [
+            {
+              title: "13.1: Traversals",
+              problems: [
+                {
+                  name: "Binary Tree Traversals",
+                  url: "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+                },
+                {
+                  name: "Preorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+                },
+                {
+                  name: "Inorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+                },
+                {
+                  name: "Postorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+                },
+                {
+                  name: "Level Order Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+                },
+                {
+                  name: "Iterative Preorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+                },
+                {
+                  name: "Iterative Inorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+                },
+                {
+                  name: "Iterative Postorder Traversal (2 Stacks)",
+                  url: "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+                },
+                {
+                  name: "Iterative Postorder Traversal (1 Stack)",
+                  url: "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+                },
+              ],
+            },
+            {
+              title: "13.2: Medium Problems",
+              problems: [
+                {
+                  name: "Height of a Binary Tree",
+                  url: "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+                },
+                {
+                  name: "Check for Balanced Binary Tree",
+                  url: "https://leetcode.com/problems/balanced-binary-tree/",
+                },
+                {
+                  name: "Diameter of a Binary Tree",
+                  url: "https://leetcode.com/problems/diameter-of-binary-tree/",
+                },
+                {
+                  name: "Maximum Path Sum",
+                  url: "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+                },
+                {
+                  name: "Same Tree",
+                  url: "https://leetcode.com/problems/same-tree/",
+                },
+                {
+                  name: "Zig-Zag Traversal of Binary Tree",
+                  url: "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+                },
+                {
+                  name: "Boundary Traversal of a Binary Tree",
+                  url: "https://leetcode.com/problems/boundary-of-binary-tree/",
+                },
+                {
+                  name: "Vertical Order Traversal of a Binary Tree",
+                  url: "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+                },
+                {
+                  name: "Top View of a Binary Tree",
+                  url: "https://leetcode.com/problems/binary-tree-right-side-view/",
+                },
+                {
+                  name: "Bottom View of a Binary Tree",
+                  url: "https://leetcode.com/problems/binary-tree-right-side-view/",
+                },
+                {
+                  name: "Right/Left View of a Binary Tree",
+                  url: "https://leetcode.com/problems/binary-tree-right-side-view/",
+                },
+                {
+                  name: "Symmetric Binary Tree",
+                  url: "https://leetcode.com/problems/symmetric-tree/",
+                },
+              ],
+            },
+            {
+              title: "13.3: Hard Problems",
+              problems: [
+                {
+                  name: "Root to Node Path in a Binary Tree",
+                  url: "https://leetcode.com/problems/all-paths-from-source-to-target/",
+                },
+                {
+                  name: "Lowest Common Ancestor of a Binary Tree",
+                  url: "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+                },
+                {
+                  name: "Maximum Width of a Binary Tree",
+                  url: "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+                },
+                {
+                  name: "All Nodes Distance K in a Binary Tree",
+                  url: "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+                },
+                {
+                  name: "Minimum time taken to burn the Binary Tree from a Node",
+                  url: "https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/",
+                },
+                {
+                  name: "Count total Nodes in a Complete Binary Tree",
+                  url: "https://leetcode.com/problems/count-complete-tree-nodes/",
+                },
+                {
+                  name: "Construct a Binary Tree from Preorder and Inorder Traversal",
+                  url: "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+                },
+                {
+                  name: "Construct a Binary Tree from Inorder and Postorder Traversal",
+                  url: "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+                },
+                {
+                  name: "Serialize and Deserialize a Binary Tree",
+                  url: "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+                },
+                {
+                  name: "Morris Preorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+                },
+                {
+                  name: "Morris Inorder Traversal",
+                  url: "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+                },
+                {
+                  name: "Flatten a Binary Tree to a Linked List",
+                  url: "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 14: Binary Search Trees",
+          sections: [
+            {
+              title: "14.1: Concepts",
+              problems: [
+                {
+                  name: "Introduction to BST",
+                  url: "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+                },
+                {
+                  name: "Search in a Binary Search Tree",
+                  url: "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+                },
+                {
+                  name: "Ceil in a Binary Search Tree",
+                  url: "https://leetcode.com/problems/closest-binary-search-tree-value/",
+                },
+                {
+                  name: "Floor in a Binary Search Tree",
+                  url: "https://leetcode.com/problems/closest-binary-search-tree-value/",
+                },
+                {
+                  name: "Insert a node in a Binary Search Tree",
+                  url: "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+                },
+                {
+                  name: "Delete a node in a Binary Search Tree",
+                  url: "https://leetcode.com/problems/delete-node-in-a-bst/",
+                },
+                {
+                  name: "Find K-th smallest element in a BST",
+                  url: "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+                },
+                {
+                  name: "Find K-th largest element in a BST",
+                  url: "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+                },
+                {
+                  name: "Validate Binary Search Tree",
+                  url: "https://leetcode.com/problems/validate-binary-search-tree/",
+                },
+                {
+                  name: "Lowest Common Ancestor of a Binary Search Tree",
+                  url: "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+                },
+                {
+                  name: "Construct a BST from a preorder traversal",
+                  url: "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+                },
+                {
+                  name: "Inorder Successor/Predecessor in a BST",
+                  url: "https://leetcode.com/problems/inorder-successor-in-bst/",
+                },
+              ],
+            },
+            {
+              title: "14.2: Practice",
+              problems: [
+                {
+                  name: "Binary Search Tree Iterator",
+                  url: "https://leetcode.com/problems/binary-search-tree-iterator/",
+                },
+                {
+                  name: "Two Sum IV - Input is a BST",
+                  url: "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+                },
+                {
+                  name: "Recover Binary Search Tree",
+                  url: "https://leetcode.com/problems/recover-binary-search-tree/",
+                },
+                {
+                  name: "Largest BST in a Binary Tree",
+                  url: "https://leetcode.com/problems/largest-bst-subtree/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 15: Graphs",
+          sections: [
+            {
+              title: "15.1: Learning",
+              problems: [
+                {
+                  name: "Graph Representation",
+                  url: "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+                },
+                {
+                  name: "BFS of Graph",
+                  url: "https://leetcode.com/problems/all-paths-from-source-to-target/",
+                },
+                {
+                  name: "DFS of Graph",
+                  url: "https://leetcode.com/problems/all-paths-from-source-to-target/",
+                },
+              ],
+            },
+            {
+              title: "15.2: Problems",
+              problems: [
+                {
+                  name: "Number of Provinces",
+                  url: "https://leetcode.com/problems/number-of-provinces/",
+                },
+                {
+                  name: "Number of Islands",
+                  url: "https://leetcode.com/problems/number-of-islands/",
+                },
+                {
+                  name: "Flood Fill",
+                  url: "https://leetcode.com/problems/flood-fill/",
+                },
+                {
+                  name: "Rotting Oranges",
+                  url: "https://leetcode.com/problems/rotting-oranges/",
+                },
+                {
+                  name: "Detect cycle in an undirected graph",
+                  url: "https://leetcode.com/problems/graph-valid-tree/",
+                },
+                {
+                  name: "01 Matrix",
+                  url: "https://leetcode.com/problems/01-matrix/",
+                },
+                {
+                  name: "Surrounded Regions",
+                  url: "https://leetcode.com/problems/surrounded-regions/",
+                },
+                {
+                  name: "Number of Enclaves",
+                  url: "https://leetcode.com/problems/number-of-enclaves/",
+                },
+                {
+                  name: "Word Ladder",
+                  url: "https://leetcode.com/problems/word-ladder/",
+                },
+                {
+                  name: "Word Ladder II",
+                  url: "https://leetcode.com/problems/word-ladder-ii/",
+                },
+                {
+                  name: "Number of Distinct Islands",
+                  url: "https://leetcode.com/problems/number-of-distinct-islands/",
+                },
+                {
+                  name: "Bipartite Graph",
+                  url: "https://leetcode.com/problems/is-graph-bipartite/",
+                },
+                {
+                  name: "Detect cycle in a directed graph",
+                  url: "https://leetcode.com/problems/course-schedule-ii/",
+                },
+              ],
+            },
+            {
+              title: "15.3: Topo Sort and Problems",
+              problems: [
+                {
+                  name: "Topological sort",
+                  url: "https://leetcode.com/problems/course-schedule-ii/",
+                },
+                {
+                  name: "Course Schedule",
+                  url: "https://leetcode.com/problems/course-schedule/",
+                },
+                {
+                  name: "Course Schedule II",
+                  url: "https://leetcode.com/problems/course-schedule-ii/",
+                },
+                {
+                  name: "Find Eventual Safe States",
+                  url: "https://leetcode.com/problems/find-eventual-safe-states/",
+                },
+                {
+                  name: "Alien Dictionary",
+                  url: "https://leetcode.com/problems/alien-dictionary/",
+                },
+              ],
+            },
+            {
+              title: "15.4: Shortest Path Algorithms and Problems",
+              problems: [
+                {
+                  name: "Shortest path in Undirected Graph with unit weights",
+                  url: "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+                },
+                {
+                  name: "Shortest path in Directed Acyclic Graph",
+                  url: "https://leetcode.com/problems/shortest-path-with-alternating-colors/",
+                },
+                {
+                  name: "Dijkstra's Algorithm",
+                  url: "https://leetcode.com/problems/path-with-maximum-probability/",
+                },
+                {
+                  name: "Path With Minimum Effort",
+                  url: "https://leetcode.com/problems/path-with-minimum-effort/",
+                },
+                {
+                  name: "Cheapest Flights Within K Stops",
+                  url: "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+                },
+                {
+                  name: "Network Delay Time",
+                  url: "https://leetcode.com/problems/network-delay-time/",
+                },
+                {
+                  name: "Number of Ways to Arrive at Destination",
+                  url: "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+                },
+                {
+                  name: "Bellman-Ford algorithm",
+                  url: "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+                },
+                {
+                  name: "Floyd Warshall Algorithm",
+                  url: "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+                },
+                {
+                  name: "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+                  url: "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+                },
+              ],
+            },
+            {
+              title: "15.5: Minimum Spanning Tree",
+              problems: [
+                {
+                  name: "Minimum Spanning Tree",
+                  url: "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+                },
+                {
+                  name: "Number of Operations to Make Network Connected",
+                  url: "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+                },
+                {
+                  name: "Most Stones Removed with Same Row or Column",
+                  url: "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+                },
+                {
+                  name: "Accounts Merge",
+                  url: "https://leetcode.com/problems/accounts-merge/",
+                },
+                {
+                  name: "Kruskal’s algorithm",
+                  url: "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+                },
+                {
+                  name: "Bridges in Graph",
+                  url: "https://leetcode.com/problems/critical-connections-in-a-network/",
+                },
+                {
+                  name: "Articulation Point in Graph",
+                  url: "https://leetcode.com/problems/critical-connections-in-a-network/",
+                },
+                {
+                  name: "Strongly Connected Components",
+                  url: "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 16: Dynamic Programming",
+          sections: [
+            {
+              title: "16.1: Introduction to DP",
+              problems: [
+                {
+                  name: "Introduction to Dynamic Programming",
+                  url: "https://leetcode.com/problems/fibonacci-number/",
+                },
+                {
+                  name: "Climbing Stairs",
+                  url: "https://leetcode.com/problems/climbing-stairs/",
+                },
+                {
+                  name: "Frog Jump",
+                  url: "https://leetcode.com/problems/frog-jump/",
+                },
+                {
+                  name: "House Robber",
+                  url: "https://leetcode.com/problems/house-robber/",
+                },
+                {
+                  name: "House Robber II",
+                  url: "https://leetcode.com/problems/house-robber-ii/",
+                },
+                {
+                  name: "Ninja’s Training",
+                  url: "https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/",
+                },
+              ],
+            },
+            {
+              title: "16.2: 1D DP",
+              problems: [
+                {
+                  name: "Maximum sum of non-adjacent elements",
+                  url: "https://leetcode.com/problems/house-robber/",
+                },
+              ],
+            },
+            {
+              title: "16.3: 2D/3D DP and DP on Grids",
+              problems: [
+                {
+                  name: "Unique Paths",
+                  url: "https://leetcode.com/problems/unique-paths/",
+                },
+                {
+                  name: "Unique Paths II",
+                  url: "https://leetcode.com/problems/unique-paths-ii/",
+                },
+                {
+                  name: "Minimum Path Sum",
+                  url: "https://leetcode.com/problems/minimum-path-sum/",
+                },
+                {
+                  name: "Triangle",
+                  url: "https://leetcode.com/problems/triangle/",
+                },
+                {
+                  name: "Minimum Falling Path Sum",
+                  url: "https://leetcode.com/problems/minimum-falling-path-sum/",
+                },
+                {
+                  name: "Cherry Pickup II",
+                  url: "https://leetcode.com/problems/cherry-pickup-ii/",
+                },
+              ],
+            },
+            {
+              title: "16.4: DP on Subsequences",
+              problems: [
+                {
+                  name: "Subset Sum Equal To K",
+                  url: "https://leetcode.com/problems/partition-equal-subset-sum/",
+                },
+                {
+                  name: "Partition Equal Subset Sum",
+                  url: "https://leetcode.com/problems/partition-equal-subset-sum/",
+                },
+                {
+                  name: "Partition A Set Into Two Subsets With Minimum Absolute Sum Difference",
+                  url: "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/",
+                },
+                {
+                  name: "0/1 Knapsack",
+                  url: "https://leetcode.com/problems/ones-and-zeroes/",
+                },
+                {
+                  name: "Coin Change",
+                  url: "https://leetcode.com/problems/coin-change/",
+                },
+                {
+                  name: "Target Sum",
+                  url: "https://leetcode.com/problems/target-sum/",
+                },
+                {
+                  name: "Unbounded Knapsack",
+                  url: "https://leetcode.com/problems/coin-change-ii/",
+                },
+                {
+                  name: "Rod cutting problem",
+                  url: "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+                },
+              ],
+            },
+            {
+              title: "16.5: DP on Strings",
+              problems: [
+                {
+                  name: "Longest Common Subsequence",
+                  url: "https://leetcode.com/problems/longest-common-subsequence/",
+                },
+                {
+                  name: "Longest Common Substring",
+                  url: "https://leetcode.com/problems/maximum-length-of-repeated-subarray/",
+                },
+                {
+                  name: "Longest Palindromic Subsequence",
+                  url: "https://leetcode.com/problems/longest-palindromic-subsequence/",
+                },
+                {
+                  name: "Minimum Insertion Steps to Make a String Palindrome",
+                  url: "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+                },
+                {
+                  name: "Minimum Number of Deletions and Insertions",
+                  url: "https://leetcode.com/problems/delete-operation-for-two-strings/",
+                },
+                {
+                  name: "Shortest Common Supersequence",
+                  url: "https://leetcode.com/problems/shortest-common-supersequence/",
+                },
+                {
+                  name: "Distinct Subsequences",
+                  url: "https://leetcode.com/problems/distinct-subsequences/",
+                },
+                {
+                  name: "Edit Distance",
+                  url: "https://leetcode.com/problems/edit-distance/",
+                },
+                {
+                  name: "Wildcard Matching",
+                  url: "https://leetcode.com/problems/wildcard-matching/",
+                },
+              ],
+            },
+            {
+              title: "16.6: DP on Stocks",
+              problems: [
+                {
+                  name: "Best Time to Buy and Sell Stock",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock II",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock III",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock IV",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock with Cooldown",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+                },
+                {
+                  name: "Best Time to Buy and Sell Stock with Transaction Fee",
+                  url: "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+                },
+              ],
+            },
+            {
+              title: "16.7: DP on LIS",
+              problems: [
+                {
+                  name: "Longest Increasing Subsequence",
+                  url: "https://leetcode.com/problems/longest-increasing-subsequence/",
+                },
+                {
+                  name: "Largest Divisible Subset",
+                  url: "https://leetcode.com/problems/largest-divisible-subset/",
+                },
+                {
+                  name: "Longest String Chain",
+                  url: "https://leetcode.com/problems/longest-string-chain/",
+                },
+                {
+                  name: "Number of Longest Increasing Subsequences",
+                  url: "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+                },
+              ],
+            },
+            {
+              title: "16.8: DP on Matrix Chain Multiplication",
+              problems: [
+                {
+                  name: "Matrix Chain Multiplication",
+                  url: "https://leetcode.com/problems/minimum-score-triangulation-of-polygon/",
+                },
+                {
+                  name: "Minimum Cost to Cut a Stick",
+                  url: "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+                },
+                {
+                  name: "Burst Balloons",
+                  url: "https://leetcode.com/problems/burst-balloons/",
+                },
+                {
+                  name: "Palindrome Partitioning II",
+                  url: "https://leetcode.com/problems/palindrome-partitioning-ii/",
+                },
+                {
+                  name: "Partition Array for Maximum Sum",
+                  url: "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+                },
+              ],
+            },
+            {
+              title: "16.9: DP on Squares",
+              problems: [
+                {
+                  name: "Maximal Rectangle",
+                  url: "https://leetcode.com/problems/maximal-rectangle/",
+                },
+                {
+                  name: "Count Square Submatrices with All Ones",
+                  url: "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          step: "Step 17: Tries",
+          sections: [
+            {
+              title: "17.1: Theory and Problems",
+              problems: [
+                {
+                  name: "Implement Trie",
+                  url: "https://leetcode.com/problems/implement-trie-prefix-tree/",
+                },
+                {
+                  name: "Implement Trie II",
+                  url: "https://leetcode.com/problems/implement-trie-ii-prefix-tree/",
+                },
+                {
+                  name: "Longest String with All Prefixes",
+                  url: "https://leetcode.com/problems/longest-word-in-dictionary/",
+                },
+                {
+                  name: "Number of Distinct Substrings in a String",
+                  url: "https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/",
+                },
+                {
+                  name: "Power Set",
+                  url: "https://leetcode.com/problems/subsets/",
+                },
+                {
+                  name: "Maximum XOR of two numbers in an array",
+                  url: "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+                },
+                {
+                  name: "Maximum XOR With an Element From Array",
+                  url: "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+                },
+              ],
+            },
+          ],
+        },
+      ];
+
+      const problemListContainer = document.getElementById("problem-list");
+      let problemCounter = 1;
+
+      fullProblemData.forEach((stepData) => {
+        const stepDiv = document.createElement("div");
+        stepDiv.className = "bg-white p-6 rounded-xl shadow-lg";
+
+        const stepTitle = document.createElement("h2");
+        stepTitle.className =
+          "text-2xl font-bold text-gray-800 border-b-2 border-gray-200 pb-3 mb-4";
+        stepTitle.textContent = stepData.step;
+        stepDiv.appendChild(stepTitle);
+
+        const sectionsContainer = document.createElement("div");
+        sectionsContainer.className = "space-y-6";
+
+        stepData.sections.forEach((sectionData) => {
+          const sectionDiv = document.createElement("div");
+
+          const sectionTitle = document.createElement("h3");
+          sectionTitle.className = "text-xl font-semibold text-gray-700 mb-3";
+          sectionTitle.textContent = sectionData.title;
+          sectionDiv.appendChild(sectionTitle);
+
+          const problemList = document.createElement("ul");
+          problemList.className = "space-y-2 list-inside";
+
+          sectionData.problems.forEach((problem) => {
+            const listItem = document.createElement("li");
+            listItem.className = "flex items-center text-gray-600";
+
+            const numberSpan = document.createElement("span");
+            numberSpan.className =
+              "text-sm font-bold text-gray-500 mr-3 w-8 text-right";
+            numberSpan.textContent = `${problemCounter}.`;
+
+            const link = document.createElement("a");
+            link.href = problem.url;
+            link.textContent = problem.name;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.className =
+              "hover:text-blue-600 hover:underline transition-colors";
+
+            listItem.appendChild(numberSpan);
+            listItem.appendChild(link);
+            problemList.appendChild(listItem);
+            problemCounter++;
+          });
+
+          sectionDiv.appendChild(problemList);
+          sectionsContainer.appendChild(sectionDiv);
+        });
+
+        stepDiv.appendChild(sectionsContainer);
+        problemListContainer.appendChild(stepDiv);
+      });
+    </script>
+  </body>
+</html>
